@@ -1,0 +1,30 @@
+{
+  "name": "muj-starter",
+  "version": "1.0.0",
+  "description": "CLI nástroj pro generování boilerplate projektů",
+  "main": "src/index.js",
+  "bin": {
+    "muj-starter": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "generator",
+    "boilerplate",
+    "scaffold"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ projectName }} - Statický web">
+    <title>{{ projectName }}</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__logo">{{ projectName }}</div>
+            <ul class="nav__menu">
+                <li><a href="#home" class="nav__link">Domů</a></li>
+                <li><a href="#about" class="nav__link">O nás</a></li>
+                <li><a href="#contact" class="nav__link">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero__content">
+                <h1 class="hero__title">Vítej v {{ projectName }}!</h1>
+                <p class="hero__subtitle">Tvůj nový projekt je připraven k vývoji.</p>
+                <button class="btn btn--primary" id="ctaButton">Začít</button>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section__title">O projektu</h2>
+                <p class="section__text">
+                    Tento projekt byl vytvořen pomocí <strong>muj-starter</strong> generátoru.
+                    Obsahuje základní strukturu HTML, CSS a JavaScript připravenou k dalšímu rozvoji.
+                </p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <span class="feature__icon">🎨</span>
+                        <h3 class="feature__title">Moderní CSS</h3>
+                        <p class="feature__text">Responzivní design s CSS proměnnými</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature__icon">⚡</span>
+                        <h3 class="feature__title">Rychlý start</h3>
+                        <p class="feature__text">Žádné závislosti, stačí otevřít v prohlížeči</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature__icon">🐳</span>
+                        <h3 class="feature__title">Docker ready</h3>
+                        <p class="feature__text">Připravený Dockerfile pro deployment</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section--dark">
+            <div class="container">
+                <h2 class="section__title">Kontakt</h2>
+                <form class="form" id="contactForm">
+                    <div class="form__group">
+                        <label for="name" class="form__label">Jméno</label>
+                        <input type="text" id="name" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="email" class="form__label">E-mail</label>
+                        <input type="email" id="email" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="message" class="form__label">Zpráva</label>
+                        <textarea id="message" class="form__input form__textarea" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Odeslat</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; {{ year }} {{ projectName }}. Všechna práva vyhrazena.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
